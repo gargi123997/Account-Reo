@@ -12,7 +12,7 @@ import lombok.Data;
         description = "Schema to held account information"
 )
 public class AccountsDto {
-
+// this is account number
     @NotEmpty(message = "Account number must be 10 digit...")
 
     @Pattern(regexp = "^[0-9]{10}$",message = "Account number must be 10 digit..")
