@@ -1,0 +1,19 @@
+
+spring:
+  application:
+    name: accounts
+  datasource:
+    #driver-class-name: com.mysql.cj.jdbc.driver
+    url: jdbc:mysql://localhost:3306/Bank?createDatabaseIfNotExist=true
+    username: root
+    password: root
+  sql:
+    init:
+      mode: always
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
+
